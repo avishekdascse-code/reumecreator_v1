@@ -1,0 +1,6 @@
+ollama
+langchain
+pdfplumber
+python-docx
+pypandoc
+llama-index

@@ -1,0 +1,7 @@
+Senior Data Scientist needed for AI team.
+Skill: Python
+Skill: Machine Learning
+Skill: NLP
+Required: Teamwork, Communication
+Responsibilities: Build predictive models, collaborate with cross-functional teams, optimize ML pipelines.
+Keywords: AI, ML, Data Science, NLP, Python
